@@ -4,8 +4,8 @@
   "citable": true,
   "reason": "",
   "run": {
-    "id": "46829234829",
-    "url": "https://github.com/sriharichepuri21/stateverdict/actions/runs/46829234829",
+    "id": "47098694277",
+    "url": "https://github.com/sriharichepuri21/stateverdict/actions/runs/47098694277",
     "commit": "c94799e10777f7ceb9e247270afef8b7cbe26e02",
     "event": "schedule"
   },
@@ -14,8 +14,8 @@
       "seed": 42,
       "schedules": 60,
       "verdicts": {
-        "PASS": 25,
-        "FAIL": 35
+        "FAIL": 35,
+        "PASS": 25
       },
       "findings": 35,
       "rulesViolated": [
@@ -35,21 +35,21 @@
     },
     "shrinks": {
       "no-fault": {
-        "status": "MINIMIZED",
+        "status": "UNRELIABLE",
         "targetRules": [
           "SV-003"
         ],
         "originalInterventions": 1,
         "minimizedInterventions": 1,
         "reductionPercent": 0,
-        "candidatesTried": 1,
-        "runs": 21,
-        "durationMs": 147925,
-        "originalFailures": 10,
-        "minimizedFailures": 10,
+        "candidatesTried": 0,
+        "runs": 10,
+        "durationMs": 68075,
+        "originalFailures": 9,
+        "minimizedFailures": 9,
         "confirmTrials": 10,
         "minimized": {
-          "name": "explore-s42-21-min",
+          "name": "explore-s42-21",
           "steps": [
             {
               "type": "PLACE_ORDER",
@@ -72,7 +72,7 @@
         "reductionPercent": 67,
         "candidatesTried": 5,
         "runs": 29,
-        "durationMs": 139555,
+        "durationMs": 134275,
         "originalFailures": 10,
         "minimizedFailures": 10,
         "confirmTrials": 10,
@@ -107,7 +107,7 @@
         "reductionPercent": 67,
         "candidatesTried": 3,
         "runs": 27,
-        "durationMs": 191684,
+        "durationMs": 191575,
         "originalFailures": 10,
         "minimizedFailures": 10,
         "confirmTrials": 10,
@@ -183,188 +183,17 @@
       "seed": 42,
       "schedules": 60,
       "verdicts": {
-        "FAIL": 45,
-        "PASS": 15
+        "ERROR": 60
       },
-      "findings": 45,
-      "rulesViolated": [
-        "SAGA-1",
-        "SAGA-2",
-        "SAGA-3"
-      ]
+      "findings": 0,
+      "rulesViolated": []
     },
-    "shrinks": {
-      "saga-1-undecided": {
-        "status": "MINIMIZED",
-        "targetRules": [
-          "SAGA-1"
-        ],
-        "originalInterventions": 5,
-        "minimizedInterventions": 1,
-        "reductionPercent": 80,
-        "candidatesTried": 10,
-        "runs": 38,
-        "durationMs": 1019076,
-        "originalFailures": 10,
-        "minimizedFailures": 10,
-        "confirmTrials": 10,
-        "minimized": {
-          "name": "saga-s42-11-min",
-          "order": {
-            "price": 100,
-            "count": 1,
-            "funds": 1000,
-            "stock": 10
-          },
-          "arms": [
-            {
-              "service": "PAYMENT",
-              "phase": "orders.reserve",
-              "fault": {
-                "type": "DELAY",
-                "copies": null,
-                "delayMs": 12000
-              }
-            }
-          ],
-          "valid": true
-        }
-      },
-      "saga-2-faults": {
-        "status": "MINIMIZED",
-        "targetRules": [
-          "SAGA-2"
-        ],
-        "originalInterventions": 4,
-        "minimizedInterventions": 1,
-        "reductionPercent": 75,
-        "candidatesTried": 6,
-        "runs": 32,
-        "durationMs": 245838,
-        "originalFailures": 10,
-        "minimizedFailures": 10,
-        "confirmTrials": 10,
-        "minimized": {
-          "name": "saga-s42-10-min",
-          "order": {
-            "price": 100,
-            "count": 1,
-            "funds": 1000,
-            "stock": 10
-          },
-          "arms": [
-            {
-              "service": "STOCK",
-              "phase": "orders.reserve",
-              "fault": {
-                "type": "DUPLICATE",
-                "copies": 2,
-                "delayMs": null
-              }
-            }
-          ],
-          "valid": true
-        }
-      },
-      "saga-2-rejected": {
-        "status": "MINIMIZED",
-        "targetRules": [
-          "SAGA-2"
-        ],
-        "originalInterventions": 4,
-        "minimizedInterventions": 1,
-        "reductionPercent": 75,
-        "candidatesTried": 4,
-        "runs": 30,
-        "durationMs": 394127,
-        "originalFailures": 10,
-        "minimizedFailures": 10,
-        "confirmTrials": 10,
-        "minimized": {
-          "name": "saga-s42-23-min",
-          "order": {
-            "price": 5000,
-            "count": 1,
-            "funds": 1000,
-            "stock": 10
-          },
-          "arms": [],
-          "valid": true
-        }
-      },
-      "saga-3-rejected": {
-        "status": "MINIMIZED",
-        "targetRules": [
-          "SAGA-3"
-        ],
-        "originalInterventions": 3,
-        "minimizedInterventions": 1,
-        "reductionPercent": 67,
-        "candidatesTried": 3,
-        "runs": 27,
-        "durationMs": 168002,
-        "originalFailures": 10,
-        "minimizedFailures": 10,
-        "confirmTrials": 10,
-        "minimized": {
-          "name": "saga-s42-9-min",
-          "order": {
-            "price": 100,
-            "count": 20,
-            "funds": 1000,
-            "stock": 10
-          },
-          "arms": [],
-          "valid": true
-        }
-      }
-    },
+    "shrinks": {},
     "controls": {
-      "campaigns": {
-        "controls-s1": {
-          "seed": 1,
-          "schedules": 30,
-          "pass": 30,
-          "falseAlarmsOrFindings": 0,
-          "inconclusive": 0,
-          "error": 0
-        },
-        "controls-s2": {
-          "seed": 2,
-          "schedules": 30,
-          "pass": 30,
-          "falseAlarmsOrFindings": 0,
-          "inconclusive": 0,
-          "error": 0
-        },
-        "controls-s3": {
-          "seed": 3,
-          "schedules": 30,
-          "pass": 30,
-          "falseAlarmsOrFindings": 0,
-          "inconclusive": 0,
-          "error": 0
-        },
-        "controls-s4": {
-          "seed": 4,
-          "schedules": 30,
-          "pass": 30,
-          "falseAlarmsOrFindings": 0,
-          "inconclusive": 0,
-          "error": 0
-        },
-        "controls-s5": {
-          "seed": 5,
-          "schedules": 30,
-          "pass": 30,
-          "falseAlarmsOrFindings": 0,
-          "inconclusive": 0,
-          "error": 0
-        }
-      },
+      "campaigns": {},
       "total": {
-        "schedules": 150,
-        "pass": 150,
+        "schedules": 0,
+        "pass": 0,
         "falseAlarmsOrFindings": 0,
         "inconclusive": 0,
         "error": 0
@@ -373,6 +202,6 @@
   },
   "jobResults": {
     "commerce": "success",
-    "external": "success"
+    "external": "failure"
   }
 }
