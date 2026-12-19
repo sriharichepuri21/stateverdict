@@ -4,8 +4,8 @@
   "citable": true,
   "reason": "",
   "run": {
-    "id": "50330883047",
-    "url": "https://github.com/sriharichepuri21/stateverdict/actions/runs/50330883047",
+    "id": "50502329631",
+    "url": "https://github.com/sriharichepuri21/stateverdict/actions/runs/50502329631",
     "commit": "c94799e10777f7ceb9e247270afef8b7cbe26e02",
     "event": "schedule"
   },
@@ -14,8 +14,8 @@
       "seed": 42,
       "schedules": 60,
       "verdicts": {
-        "FAIL": 35,
-        "PASS": 25
+        "PASS": 25,
+        "FAIL": 35
       },
       "findings": 35,
       "rulesViolated": [
@@ -44,7 +44,7 @@
         "reductionPercent": 0,
         "candidatesTried": 0,
         "runs": 10,
-        "durationMs": 68110,
+        "durationMs": 68003,
         "originalFailures": 9,
         "minimizedFailures": 9,
         "confirmTrials": 10,
@@ -72,7 +72,7 @@
         "reductionPercent": 67,
         "candidatesTried": 5,
         "runs": 29,
-        "durationMs": 134272,
+        "durationMs": 139198,
         "originalFailures": 10,
         "minimizedFailures": 10,
         "confirmTrials": 10,
@@ -107,7 +107,7 @@
         "reductionPercent": 67,
         "candidatesTried": 3,
         "runs": 27,
-        "durationMs": 191235,
+        "durationMs": 191451,
         "originalFailures": 10,
         "minimizedFailures": 10,
         "confirmTrials": 10,
@@ -183,10 +183,10 @@
       "seed": 42,
       "schedules": 60,
       "verdicts": {
-        "FAIL": 44,
-        "PASS": 16
+        "FAIL": 45,
+        "PASS": 15
       },
-      "findings": 44,
+      "findings": 45,
       "rulesViolated": [
         "SAGA-1",
         "SAGA-2",
@@ -204,7 +204,7 @@
         "reductionPercent": 80,
         "candidatesTried": 10,
         "runs": 38,
-        "durationMs": 1018083,
+        "durationMs": 1019432,
         "originalFailures": 10,
         "minimizedFailures": 10,
         "confirmTrials": 10,
@@ -240,7 +240,7 @@
         "reductionPercent": 75,
         "candidatesTried": 6,
         "runs": 32,
-        "durationMs": 245178,
+        "durationMs": 245898,
         "originalFailures": 10,
         "minimizedFailures": 10,
         "confirmTrials": 10,
@@ -276,7 +276,7 @@
         "reductionPercent": 75,
         "candidatesTried": 4,
         "runs": 30,
-        "durationMs": 393927,
+        "durationMs": 394929,
         "originalFailures": 10,
         "minimizedFailures": 10,
         "confirmTrials": 10,
@@ -302,7 +302,7 @@
         "reductionPercent": 67,
         "candidatesTried": 3,
         "runs": 27,
-        "durationMs": 168737,
+        "durationMs": 168797,
         "originalFailures": 10,
         "minimizedFailures": 10,
         "confirmTrials": 10,
